@@ -31,11 +31,14 @@ d2(note"0 .. 7":s"piano")  -- TODO
 modal supports:
 * Tidal style custom operators for value combining(*arithmetics not yet*). 
 * Mini-notation (**in construction**) that need no quotes.
+* `Quoting` (not the lisp way lol) for strings to embed named pattern into mini-notation
 
 
 ```haskell
 d1 s bd
 d2 note [0 .. 7] |> s piano
+a = cp
+d3 s [bd 'a 'a] // -> [bd cp cp]
 ```
 
 
