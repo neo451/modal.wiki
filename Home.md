@@ -14,7 +14,7 @@ and thanks to the amazing and powerful lpeg library, modal also support the *max
 **note this is under active construction**
 
 ```haskell
-d1 every <3 4> (|x| x |+ 7) note [0 4 7]
+d1 $ every <3 4> (|x| x |+ 7) note [0 4 7]
 ```
 
 # Syntax
@@ -35,10 +35,10 @@ modal supports:
 
 
 ```haskell
-d1 s bd
-d2 note [0 .. 7] |> s piano
+d1 $ s bd
+d2 $ note [0 .. 7] |> s piano
 a = cp
-d3 s [bd 'a 'a] // -> [bd cp cp]
+d3 $ s [bd 'a 'a] // -> [bd cp cp]
 ```
 
 
