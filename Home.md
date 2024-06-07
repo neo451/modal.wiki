@@ -106,4 +106,18 @@ bd = 808bd
 [^bd sd]
 ```
 
+# TODOs
+1. pattern of functions(tranformations)
+```haskell
+every 4 [(fast 2) rev] $ note 1
+```
+this is not possibe for current haskell implementation where every's second param is just a function, but might be possible just by fully patternify???
+this might just be like a good syntax arround `spread`?
+
+2. lib pats && auto sample name swap
+```haskell
+// M.fonf = reify("bd sd bd sd") -- libaray patterns
+> bd = 808bd
+> fonf = 808bd sd 808 bd
+```
 
