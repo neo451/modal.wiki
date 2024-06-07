@@ -25,13 +25,13 @@ In lua, most strings that passed into where should be a Pattern are always patte
 
 ```lua
 d1(s"bd")
-d2(note"0 .. 7":s"piano")  -- TODO
+d2(note"0 .. 7":s"piano")
 ```
 
 modal supports:
-* Tidal style custom operators for value combining(*arithmetics not yet*). 
-* Mini-notation (**in construction**) that need no quotes.
-* `Quoting` (not the lisp way lol) for strings to embed named pattern into mini-notation
+* Tidal style custom operators. 
+* Mini-notation that need no quotes.
+* `Quoting` for strings to embed named pattern into mini-notation
 
 
 ```haskell
