@@ -7,6 +7,7 @@ modal aimed to be both a lua library that looks alot like strudel:
 
 ```lua
 d1(every("<3 4>", "x -> x |+ 7", note"[0 3 7]")
+note"0 7":every(4, "|+ note 1"):d1()
 ```
 
 and thanks to the amazing and powerful lpeg library, modal also support the *maxi* notation, discussed here: https://github.com/tidalcycles/strudel/discussions/96
@@ -43,7 +44,7 @@ d3 $ s [bd ^a ^a] // -> [bd cp cp]
 
 
 ## Functions
-In lua, both strudel style methods and tidal style transformation functions are supported:
+In lua, most library functions support both strudel style method calling and tidal style function calling:
 
 ```lua
 euclid(3, 8, 1, s"bd")
@@ -51,9 +52,11 @@ euclid(3, 8, 1, s"bd")
 s"bd":euclid(3, 8, 1)
 ```
 
-In modal, method calling does not make sense, though.
+### Partial application
 
-In both case, the tidal style functions are *smartly curried* like in haskell
+In modal, method calling does not make sense, also, currying the method calls make no sense as well.
+
+In both case, the tidal style functions are *smartly curried* like in haskell, meaning you can do partial application easily like in Tidal
 
 ```lua
 off(0.25, euclid(3,8,1), s"bd")
@@ -62,6 +65,24 @@ off(0.25, euclid(3,8,1), s"bd")
 ```haskell
 off 0.25 (euclid 3 8 1) s bd
 ```
+
+### Composing
+```lua
+-- OO-style method chaining
+id = function(a)
+   return a:fast(2):slow(2)
+end
+
+-- functional style piping
+id = pipe(fast(2), slow(2))
+
+```
+**TODO**
+```haskell
+id = fast 2 . slow 2
+```
+
+
 
 ## Embedding patterns
 
