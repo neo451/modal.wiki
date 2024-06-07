@@ -6,15 +6,15 @@ This page documents some design process, syntax difference with tidal/strudel an
 modal aimed to be both a lua library that looks alot like strudel:
 
 ```lua
-d1(every("<3 4>", "|x| x |+ 7", note"[0 3 7]")
+d1(every("<3 4>", "x -> x |+ 7", note"[0 3 7]")
 ```
 
 and thanks to the amazing and powerful lpeg library, modal also support the *maxi* notation, discussed here: https://github.com/tidalcycles/strudel/discussions/96
 
-**note this is under active construction**
+**this is under active construction**
 
 ```haskell
-d1 $ every <3 4> (|x| x |+ 7) note [0 4 7]
+d1 $ every <3 4> (|+ note 7) note [0 4 7] -- TODO
 ```
 
 # Syntax
