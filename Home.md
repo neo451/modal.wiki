@@ -63,5 +63,26 @@ off(0.25, euclid(3,8,1), s"bd")
 off 0.25 (euclid 3 8 1) s bd
 ```
 
+## Embedding patterns
+
+declare reusable patterns and sample names is especially easy in this environment
+
+```lua
+a = 1  -- only with global vars
+reify"^a 2 3" --> [1 2 3]
+ff = "bd!4"
+reify"^ff, ~ sd ~ sd" --> [bd [bd sd] bd [bd sd]]
+bd = 808bd
+reify"^bd sd"
+```
+
+```haskell
+a = 1
+[^a 2 3]
+ff = [bd!4]
+[^ff, ~ sd ~ sd]
+bd = 808bd
+[^bd sd]
+```
 
 
