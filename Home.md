@@ -1,4 +1,4 @@
-Welcome to the modal w
+Welcome to the modal!
 This page documents some design process, syntax difference with tidal/strudel and (maybe) new features.
 
 # Overall structure
