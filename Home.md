@@ -38,7 +38,7 @@ modal supports:
 d1 $ s bd
 d2 $ note [0 .. 7] |> s piano
 a = cp
-d3 $ s [bd 'a 'a] // -> [bd cp cp]
+d3 $ s [bd ^a ^a] // -> [bd cp cp]
 ```
 
 
