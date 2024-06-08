@@ -123,7 +123,7 @@ this might just be like a good syntax arround `spread`?
 
 3. some *healthy* amount of dot method syntax in modal
 
-```
+```haskell
 // modal
 s "bd" |> lpf sine.range(200, 2000)
 ```
