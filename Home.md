@@ -121,3 +121,10 @@ this might just be like a good syntax arround `spread`?
 > fonf = 808bd sd 808 bd
 ```
 
+3. some *healthy* amount of dot method syntax in modal
+
+```
+// modal
+s "bd" |> lpf sine.range(200, 2000)
+```
+
