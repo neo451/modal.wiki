@@ -20,27 +20,63 @@ d1 $ every <3 4> (|+ note 7) note [0 4 7] -- TODO
 
 # Syntax
 
-## Literals and Mini-notation
+## Literals
 
-In lua, most strings that passed into where should be a Pattern are always patternified:
+In lua, 
 
 ```lua
+-- lua: strings mostly gets converted to pattern
 d1(s"bd")
 d2(note"0 .. 7":s"piano")
 ```
 
-modal supports:
-* Tidal style custom operators. 
-* Mini-notation that need no quotes.
-* `Quoting` for strings to embed named pattern into mini-notation
+```haskell
+-- modal: no quotes needed!
+d1 $ s bd
+d2 $ note [0 .. 7] |> s piano 
+```
 
+## mini-notation
+
+### Structures
 
 ```haskell
-d1 $ s bd
-d2 $ note [0 .. 7] |> s piano
-a = cp
-d3 $ s [bd ^a ^a] // -> [bd cp cp]
+-- () is just like lisp lists
+> (fast 2 bd)
+-- [,] is fastcat / timecat / stack
+> [bd sd]
+> [bd sd, ~ cp]
+-- <> is slowcat / arrange
+> <bd sd>
+-- {,}%x is polymeter
+> {bd sd cp, hh}%5
+
+-- should be able to combine these dynamically
+> [bd <sd cp>]
+> [(fast 2 bd) sd] -- not that useful? 
 ```
+
+### Modifiers
+```haskell
+-- these work outside structures
+> bd*2 
+> bd/2
+> bd?0.7
+> bd(3,8)
+> bd:2 -- parser works but params funcs not yet
+
+-- these work inside all structures
+> [bd!3 sd]
+> <bd@3 sd>
+> <0 .. 3> -- eq to <0 1 2 3> actually more sensible than tidal/strudel?
+```
+
+### ideas
+1. dot method?
+`> lpf sine.range(200, 2000)`
+2. literal lists that translates to lua table
+`> layer '((fast 2) rev) $ s [bd sd]`
+
 
 
 ## Functions
@@ -116,15 +152,7 @@ this might just be like a good syntax arround `spread`?
 
 2. lib pats && auto sample name swap
 ```haskell
-// M.fonf = reify("bd sd bd sd") -- libaray patterns
+-- M.fonf = reify("bd sd bd sd") -- libaray patterns
 > bd = 808bd
 > fonf = 808bd sd 808 bd
 ```
-
-3. some *healthy* amount of dot method syntax in modal
-
-```haskell
-// modal
-s "bd" |> lpf sine.range(200, 2000)
-```
-
