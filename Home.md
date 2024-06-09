@@ -53,7 +53,7 @@ d2 $ note [0 .. 7] |> s piano
 > <bd sd>
 > <bd|sd|cp>
 
--- {,}%x is polymeter
+-- {(,)}%x is polymeter
 > {bd sd cp, hh}%5
 
 -- should be able to combine these dynamically
