@@ -43,11 +43,16 @@ d2 $ note [0 .. 7] |> s piano
 ```haskell
 -- () is just like lisp lists
 > (fast 2 bd)
--- [,] is fastcat / timecat / stack
+
+-- [(,) (|)] is fastcat / timecat / stack / randcat
 > [bd sd]
 > [bd sd, ~ cp]
--- <> is slowcat / arrange
+> [bd|sd|cp]
+
+-- <(|)> is slowcat / arrange
 > <bd sd>
+> <bd|sd|cp>
+
 -- {,}%x is polymeter
 > {bd sd cp, hh}%5
 
