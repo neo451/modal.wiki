@@ -22,7 +22,6 @@ d1 $ every <3 4> (|+ note 7) note [0 4 7] -- TODO
 
 ## Literals
 
-In lua, 
 
 ```lua
 -- lua: strings mostly gets converted to pattern
@@ -36,7 +35,7 @@ d1 $ s bd
 d2 $ note [0 .. 7] |> s piano 
 ```
 
-## mini-notation
+## Mini-notation
 
 ### Structures
 
