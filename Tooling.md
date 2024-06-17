@@ -28,3 +28,8 @@ Pattern Time -> Pattern a -> Pattern
 
 * this project maintain both the haskell style type definitions that it uses to internally do type conversions, and the [LuaCATs](https://github.com/LuaCATS) style definitions that [lua-language-server](https://github.com/LuaLS/lua-language-server) uses
 * later there should be a simple program that compiles a chunk of modal code into lua and ask LuaLS questions, which will act as the modal language server to provide completion and diagnostics for modal sessions.
+
+# Tree-sitter
+
+* TODO
+* should be able to highlight both lua code and modal code, latter could just be taken from a small part of haskell grammar.
