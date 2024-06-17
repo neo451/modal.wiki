@@ -67,7 +67,7 @@ d2 $ note [0 .. 7] |> s piano
 > bd/2
 > bd?0.7
 > bd(3,8)
-> bd:2 -- parser works but params funcs not yet
+> bd:2
 
 -- these work inside all structures
 > [bd!3 sd]
@@ -80,6 +80,8 @@ d2 $ note [0 .. 7] |> s piano
 `> lpf sine.range(200, 2000)`
 2. literal lists that translates to lua table
 `> layer '((fast 2) rev) $ s [bd sd]`
+or more tidal like
+`> layer (fast 2, rev) $ s [bd sd]` 
 
 
 
