@@ -1,4 +1,3 @@
-# TODO
 
 There are many functions from tidal that have not landed yet.
 
