@@ -134,6 +134,7 @@ id = fast 2 . slow 2
 
 
 ## Embedding patterns
+**buggy** at the moment ...
 
 declare reusable patterns and sample names is especially easy in this environment
 
