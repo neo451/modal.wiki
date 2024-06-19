@@ -108,6 +108,13 @@ off(0.25, euclid(3,8,1), s"bd")
 off 0.25 (euclid 3 8 1) s bd
 ```
 
+you can also pattern curried functions in higher order functions like `every`
+
+
+```haskell
+> every 4 [(+ 1), (fast 2)] 1 -- > compile lua: every(4, stack { function(x) return x + 1 end, function(x) return fast(2, x) end }, 1)
+```
+
 ### Composing
 ```lua
 -- OO-style method chaining
