@@ -73,6 +73,7 @@ d2 $ note [0 .. 7] |> s piano
 > [bd!3 sd]
 > <bd@3 sd>
 > <0 .. 3> -- eq to <0 1 2 3> actually more sensible than tidal/strudel?
+> [bd sd . sd] -- TODO
 ```
 
 ### ideas
@@ -134,7 +135,7 @@ id = fast 2 . slow 2
 
 
 ## Embedding patterns
-**buggy** at the moment ...
+_only work in modal repl for now..._
 
 declare reusable patterns and sample names is especially easy in this environment
 
