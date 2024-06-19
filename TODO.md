@@ -1,6 +1,18 @@
 
 There are many functions from tidal that have not landed yet.
 
+## functionality
+1. lib pats && auto sample name swap
+```haskell
+-- M.fonf = reify("bd sd bd sd") -- libaray patterns
+> bd = 808bd
+> fonf = 808bd sd 808 bd
+```
+
+2. sample.lua, fetch samples into dirt dir, read strudel.json, and do sample name swap
+
+3. depend on a lua based sample editor like [ele](https://github.com/civboot/civlua/blob/main/cmd/ele/README.md) or [ple](https://github.com/philanc/ple/tree/master) and modify it to do block eval and edit in terminal.
+
 ## Internal
 
 * trigJoin, ...
