@@ -21,30 +21,28 @@ There are many functions from tidal that have not landed yet.
 
 * wedge
 * flatpat
-* <> operator (overlay/stack)
 * steps
 * stripe, slowstripe
 * step / step'
 * spread / spreadf / fastspread
-* append: not implemented, as made redundant by cat append is redundant #89
-* fastAppend: ditto with fastcat
-* slowAppend: ditto with slowcat
+* append
+* fastAppend
+* slowAppend
 * brak?
+*  palindrome = every(2, rev)
+
 
 ## Alteration
 
 *  rangex
 *  quantise
-*  ply
 *  stutter = echo
-*  palindrome = every(2, rev)
 *  trunc
 *  linger
 *  chunk, chunk'
 *  shuffle
 *  scramble
 *  rot
-*  spreadChoose / spreadr
 
 ## conditions
 
@@ -64,11 +62,9 @@ There are many functions from tidal that have not landed yet.
 ## Time
 
 *  hurry
-*  compress: is this compressSpan?
 *  within
 *  rotL / rotR -- add as alias for early and late
-*  jux
-*  juxBy
+*  jux / juxBy
 *  swingBy / swing
 *  ghost
 
