@@ -36,52 +36,52 @@ d2 $ note [0 .. 7] |> s piano
 
 ```haskell
 -- () is just like lisp lists
-> (fast 2 bd)
+(fast 2 bd)
 
 -- [(,) (|), (.)] is fastcat / timecat / stack / randcat
-> [bd sd]
-> [bd sd, ~ cp]
-> [bd sd . cp!3]
-> [bd|sd|cp] -- idea: should be fasted length times to diff with <1|2|3>
+[bd sd]
+[bd sd, ~ cp]
+[bd sd . cp!3]
+[bd|sd|cp] -- idea: should be fasted length times to diff with <1|2|3>
 
 -- <(|)> is slowcat / arrange
-> <bd sd>
-> <bd|sd|cp> -- equivalent to [bd|sd|cp] ... bit weird
-> <bd sd . cp!3> -- slowcat { {bd sd} , {cp, cp, cp}}
+<bd sd>
+<bd|sd|cp> -- equivalent to [bd|sd|cp] ... bit weird
+<bd sd . cp!3> -- slowcat { {bd sd} , {cp, cp, cp}}
 
 -- {(,)}%x is polymeter
-> {bd sd cp, hh}%5
+{bd sd cp, hh}%5
 
 
 -- should be able to combine these dynamically
-> [bd <sd cp>]
-> [(run 8) 3 5 2]
-> [(irand 8) 3 5 3]
+[bd <sd cp>]
+[(run 8) 3 5 2]
+[(irand 8) 3 5 3]
 ```
 
 ### Modifiers
 ```haskell
 -- these work outside structures
-> bd*2 
-> bd/2
-> bd?0.7
-> bd(3,8)
-> bd:2
+bd*2 
+bd/2
+bd?0.7
+bd(3,8)
+bd:2
 
 -- these work inside all structures
-> [bd!3 sd]
-> <bd@3 sd>
-> <0 .. 3> -- eq to <0 1 2 3> actually more sensible than tidal/strudel?
-> [bd sd . sd] -- TODO
+[bd!3 sd]
+<bd@3 sd>
+<0 .. 3> -- eq to <0 1 2 3> actually more sensible than tidal/strudel?
+[bd sd . sd] -- TODO
 ```
 
 ### ideas
 1. dot method?
-`> lpf sine.range(200, 2000)`
+`lpf sine.range(200, 2000)`
 2. literal lists that translates to lua table
-`> layer '((fast 2) rev) $ s [bd sd]`
+`layer '((fast 2) rev) $ s [bd sd]`
 or more tidal like
-`> layer (fast 2, rev) $ s [bd sd]` 
+`layer (fast 2, rev) $ s [bd sd]` 
 
 
 
@@ -134,7 +134,6 @@ id = fast 2 . slow 2
 
 
 ## Embedding patterns
-_only work in modal repl for now..._
 
 declare reusable patterns and sample names is especially easy in this environment
 
