@@ -38,21 +38,25 @@ d2 $ note [0 .. 7] |> s piano
 -- () is just like lisp lists
 > (fast 2 bd)
 
--- [(,) (|)] is fastcat / timecat / stack / randcat
+-- [(,) (|), (.)] is fastcat / timecat / stack / randcat
 > [bd sd]
 > [bd sd, ~ cp]
-> [bd|sd|cp]
+> [bd sd . cp!3]
+> [bd|sd|cp] -- idea: should be fasted length times to diff with <1|2|3>
 
 -- <(|)> is slowcat / arrange
 > <bd sd>
-> <bd|sd|cp>
+> <bd|sd|cp> -- equivalent to [bd|sd|cp] ... bit weird
+> <bd sd . cp!3> -- slowcat { {bd sd} , {cp, cp, cp}}
 
 -- {(,)}%x is polymeter
 > {bd sd cp, hh}%5
 
+
 -- should be able to combine these dynamically
 > [bd <sd cp>]
-> [(fast 2 bd) sd] -- not that useful? 
+> [(run 8) 3 5 2]
+> [(irand 8) 3 5 3]
 ```
 
 ### Modifiers
