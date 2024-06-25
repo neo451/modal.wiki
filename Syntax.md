@@ -30,6 +30,16 @@ d1 $ s bd
 d2 $ note [0 .. 7] |> s piano 
 ```
 
+## Arithemtic
+to be documented ...
+working on this
+
+```lua
+note(1):every(2, "+ [3, 7]")
+-- TODO: tidal operators, neccessary???
+note(1):every(2, "+| [3, 7]")
+```
+
 ## Mini-notation
 
 ### Structures
