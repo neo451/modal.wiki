@@ -65,8 +65,8 @@ note(1):every(2, "+| [3, 7]")
 
 -- should be able to combine these dynamically
 [bd <sd cp>]
-[(run 8) 3 5 2]
-[(irand 8) 3 5 3]
+[(run 8)/8 3 5 2]
+[(irand 8)/8 3 5 3]
 ```
 
 ### Modifiers
@@ -147,20 +147,18 @@ id = fast 2 . slow 2
 
 declare reusable patterns and sample names is especially easy in this environment
 
-```lua
-a = 1  -- only with global vars
-reify"^a 2 3" --> [1 2 3]
-ff = "bd!4"
-reify"^ff, ~ sd ~ sd" --> [bd [bd sd] bd [bd sd]]
-bd = 808bd
-reify"^bd sd"
-```
-
 ```haskell
+-- declare literals
 a = 1
-[^a 2 3]
+['a 2 3]
+-- declare patterns
 ff = [bd!4]
-[^ff, ~ sd ~ sd]
+['ff, ~ sd ~ sd]
+-- declare functions
+fast2 = (fast 2)
+inc1 = (+ 1)
+off 0.25 [fast2, inc1] 1 --- not working for now...
+-- declare sample names, later should not be necessary with autoswap
 bd = 808bd
-[^bd sd]
+['bd sd]
 ```
