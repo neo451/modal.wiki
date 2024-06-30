@@ -3,8 +3,8 @@
 modal aimed to be both a lua library that follows strudel syntax:
 
 ```lua
-d1(every("<3 4>", "x -> x |+ 7", note"[0 3 7]")
-note"0 7":every(4, "|+ note 1"):d1()
+d1(every("<3 4>", "+ 7", note"[0 3 7]")
+note"0 7":every(4, "+ 1"):d1()
 ```
 
 and the **maxi** notation, discussed here: https://github.com/tidalcycles/strudel/discussions/96
