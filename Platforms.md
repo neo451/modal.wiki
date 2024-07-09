@@ -22,7 +22,9 @@ let's run everywhere!
   - [ ] builtin?
 - [ ] embedded
   - [ ] monome norns
-  - [ ] raspi controllers?
+  - [ ] pi pico
+    - [MicroLua](https://github.com/MicroLua/MicroLua)
+    - [luapico](https://github.com/kevinboone/luapico)
 - [ ] game engines
   - [ ] love 2d
   - [ ] roblox
