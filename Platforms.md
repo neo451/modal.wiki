@@ -16,6 +16,7 @@ let's run everywhere!
 - [ ] editor
   - [x] neovim
      [modal.nvim]()
+  - [ ] [lite](https://github.com/rxi/lite)
   - [ ] micro
   - [ ] emacs
   - [ ] vscode?
