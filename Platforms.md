@@ -27,24 +27,22 @@ let's run everywhere!
   - [ ] love 2d
   - [ ] roblox
 - [ ] DAWs
-  - [ ] [protoplug]() 
+  - [ ] [protoplug](https://github.com/pac-dev/protoplug) 
   - [ ] reaper
-  - [ ] renoise
+    - [api](https://www.reaper.fm/sdk/reascript/reascripthelp.html#l)
+    - [repo](https://github.com/ReaTeam/ReaScripts)
+  - [ ] [renoise]
+    - [repo](https://github.com/renoise/xrnx)
 - [ ] node-based 'DAWs'
   - [ ] maxmsp 
-    - [lim]()
-    - [lua~]()
-    - [jit.lua]()
+    - [lim](https://github.com/andr-ew/lim)
   - [ ] VCV rack
-    - [modscript]()
+    - [modscript](https://github.com/Simon-L/ModScript)
 - [ ] browser
-  - [wasmoon]()
+  - [wasmoon](https://github.com/ceifa/wasmoon)
 ### not sure
 - [teletype]()
 - [crow]()
-- [expert sleeps]()
-- [autoplay piano???]
-
 
 
 
