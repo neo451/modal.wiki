@@ -39,10 +39,15 @@ let's run everywhere!
     - [repo](https://github.com/renoise/xrnx)
   - [ ] ardour
   - [ ] reason
+## 'Creative coding' enviroments
+  - [ ] pure data
+    - [pd-lua]
   - [ ] maxmsp 
     - [lim](https://github.com/andr-ew/lim)
   - [ ] VCV rack
     - [modscript](https://github.com/Simon-L/ModScript)
+  - [ ] [Ofelia](https://github.com/cuinjune/Ofelia)
+  - [ ] [lu5](https://github.com/matiasvlevi/lu5)
 ## browser
   - [wasmoon](https://github.com/ceifa/wasmoon)
 ## not sure
