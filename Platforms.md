@@ -7,9 +7,7 @@ let's run everywhere!
 * [ ] luvit
 * [ ] nix
 
-## Enviroments
-### sure to work
-- [ ] terminal
+## Terminal
   - [x] linux
   - [ ] windos
   - [ ] macos
@@ -21,29 +19,33 @@ let's run everywhere!
   - [ ] emacs
   - [ ] vscode?
   - [ ] builtin?
-- [ ] embedded
+## Embedded
   - [ ] monome norns
   - [ ] pi pico
     - [MicroLua](https://github.com/MicroLua/MicroLua)
     - [luapico](https://github.com/kevinboone/luapico)
-- [ ] game engines
+## Game engines
   - [ ] love 2d
   - [ ] roblox
-- [ ] DAWs
+## Games
+  - Minecraft
+    - [ ] https://github.com/IgorTimofeev/MineOS
+## DAWs
   - [ ] [protoplug](https://github.com/pac-dev/protoplug) 
   - [ ] reaper
     - [api](https://www.reaper.fm/sdk/reascript/reascripthelp.html#l)
     - [repo](https://github.com/ReaTeam/ReaScripts)
   - [ ] [renoise]
     - [repo](https://github.com/renoise/xrnx)
-- [ ] node-based 'DAWs'
+  - [ ] ardour
+  - [ ] reason
   - [ ] maxmsp 
     - [lim](https://github.com/andr-ew/lim)
   - [ ] VCV rack
     - [modscript](https://github.com/Simon-L/ModScript)
-- [ ] browser
+## browser
   - [wasmoon](https://github.com/ceifa/wasmoon)
-### not sure
+## not sure
 - [teletype]()
 - [crow]()
 
