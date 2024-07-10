@@ -41,7 +41,7 @@ let's run everywhere!
   - [ ] reason
 ## 'Creative coding' enviroments
   - [ ] pure data
-    - [pd-lua]
+    - [pd-lua](https://agraef.github.io/pd-lua/tutorial/pd-lua-intro.html)
   - [ ] maxmsp 
     - [lim](https://github.com/andr-ew/lim)
   - [ ] VCV rack
