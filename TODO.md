@@ -1,7 +1,10 @@
+# TODO
 
 There are many functions from tidal that have not landed yet.
 
+
 ## functionality
+
 1. lib pats && auto sample name swap
 ```haskell
 -- M.fonf = reify("bd sd bd sd") -- libaray patterns
@@ -11,106 +14,114 @@ There are many functions from tidal that have not landed yet.
 
 2. sample.lua, fetch samples into dirt dir, read strudel.json, and do sample name swap
 
-3. depend on a lua based sample editor like [ele](https://github.com/civboot/civlua/blob/main/cmd/ele/README.md) or [ple](https://github.com/philanc/ple/tree/master) and modify it to do block eval and edit in terminal.
+3. depend on a lua based sample editor like [ele]://github.com/civboot/civlua/blob/main/cmd/ele/README.md) or [ple]://github.com/philanc/ple/tree/master) and modify it to do block eval and edit in terminal.
+
 
 ## Internal
 
-* trigJoin, ...
+    - trigJoin, ...
+
 
 ## Low priority or won't implement
 
-* wedge
-* flatpat
-* steps
-* stripe, slowstripe
-* step / step'
-* spread / spreadf / fastspread
-* append
-* fastAppend
-* slowAppend
-* brak?
-*  palindrome = every(2, rev)
+- wedge
+- flatpat
+- steps
+- stripe, slowstripe
+- step / step'
+- spread / spreadf / fastspread
+- append
+- fastAppend
+- slowAppend
+- brak?
+- palindrome = every(2, rev)
 
 
 ## Alteration
 
-*  rangex
-*  quantise
-*  stutter = echo
-*  trunc
-*  linger
-*  chunk, chunk'
-*  shuffle
-*  scramble
-*  rot
+- rangex
+- quantise
+- stutter = echo
+- trunc
+- linger
+- chunk, chunk'
+- shuffle
+- scramble
+- rot
+
 
 ## conditions
 
-*  every' - what's this?
-*  whenmod - strange, but people do use it..
-*  sometimes, sometimesBy, someCycles, someCyclesBy
-*  choose, chooseby, wchoose, wchooseby - wchooseBy named wchooseWith in strudel
-*  struct
-*  mask
-*  sew
-*  stitch
-*  squeeze
-*  euclid, euclidLegato
-*  euclidInv, euclidFull
-*  ifp - what's this?
+- every' - what's this?
+- whenmod - strange, but people do use it..
+- sometimes, sometimesBy, someCycles, someCyclesBy
+- choose, chooseby, wchoose, wchooseby - wchooseBy named wchooseWith in strudel
+- struct
+- mask
+- sew
+- stitch
+- squeeze
+- euclid, euclidLegato
+- euclidInv, euclidFull
+- ifp - what's this?
+
 
 ## Time
 
-*  hurry
-*  within
-*  rotL / rotR -- add as alias for early and late
-*  jux / juxBy
-*  swingBy / swing
-*  ghost
+- hurry
+- within
+- rotL / rotR -- add as alias for early and late
+- jux / juxBy
+- swingBy / swing
+- ghost
+
 
 ## Harmony & Melody
 
-* scale
-  * do it properly, needs testing and more thought
-  * want to do `scale dorain $ note [1 2 3] |> s piano` rather than inside note ...
-* check out strudel impl:
-  * scaleList
-  * getScale
-  * toScale
-  * chordList
-  * arpeggiate
-  * arp
+- scale
+- do it properly, needs testing and more thought
+- want to do `scale dorain $ note [1 2 3] |> s piano` rather than inside note ...
+- check out strudel impl:
+- scaleList
+- getScale
+- toScale
+- chordList
+- arpeggiate
+- arp
+
 
 ## Transitions
 
-* anticipate / anticipateIn
-* clutch / clutchIn
-* histpan
-* interpolate / interpolateIn
-* jump / jumpIn / jumpIn' / jumpMod
-* wait / waitT
-* wash / washIn
-* xfade / xfadeIn
+- anticipate / anticipateIn
+- clutch / clutchIn
+- histpan
+- interpolate / interpolateIn
+- jump / jumpIn / jumpIn' / jumpMod
+- wait / waitT
+- wash / washIn
+- xfade / xfadeIn
+
 
 ## Sampling
 
-*  chop
-*  striate
-*  striateBy
-*  loopAt
-*  segment
-* discretise - old name for segment.. lets just stick with the new one
-*  slice
-*  splice
+- chop
+- striate
+- striateBy
+- loopAt
+- segment
+- discretise - old name for segment.. lets just stick with the new one
+- slice
+- splice
+
 
 ## Randomness
 
-*  perlin / perlinWith
-*  perlin2 / perlin2With
+- perlin / perlinWith
+- perlin2 / perlin2With
+
 
 ## Composition
 
 have arrange now, these are low-priority
-
-*  ur
-*  seqP / seqPLoop
+- ur
+- seqP / seqPLoop
